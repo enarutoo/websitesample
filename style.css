@@ -173,7 +173,7 @@ h1 {
     }
 
     50% {
-        transform: scale(1.15);
+        transform: scale(1.14);
     }
 }
 
@@ -197,7 +197,7 @@ h1 {
     }
 
     .message {
-        font-size: 118px;
+        font-size: 119px;
     }
 }
 
