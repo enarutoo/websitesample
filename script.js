@@ -6,7 +6,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     startButton.addEventListener("click", () => {
         startButton.disabled = true;
-        startButton.innerHTML = "Let's Goal! 💕";
+        startButton.innerHTML = "Let's Go! 💕";
 
         welcomeCard.classList.add("leaving");
 
